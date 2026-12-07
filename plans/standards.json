@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "verified": "2026-12-07",
+  "wording": "supports practice toward",
+  "activities": {
+   "whoAndWhy": "Talk it over after every part: tell it back and say why a character acted as they did, using the who's-who card",
+   "bigQuestion": "When a tale ends: the big question about what the tale seems to say, with a detail that shows it and a short summary"
+  },
+  "note": "Code text copied word for word from the official document named in source. Not accredited, and not a replacement for any state requirement.",
+  "attribution": "© Copyright 2010. National Governors Association Center for Best Practices and Council of Chief State School Officers. All rights reserved.",
+  "license": "Common Core State Standards public license (attribution required, quoted for reference)"
+ },
+ "standards": [
+  {
+   "code": "RL.4.3",
+   "framework": "CCSS-ELA",
+   "grade": "4",
+   "ages": "8 to 10",
+   "printed_page": 12,
+   "activity": "whoAndWhy",
+   "text": "Describe in depth a character, setting, or event in a story or drama, drawing on specific details in the text (e.g., a character’s thoughts, words, or actions).",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  },
+  {
+   "code": "RL.4.2",
+   "framework": "CCSS-ELA",
+   "grade": "4",
+   "ages": "8 to 10",
+   "printed_page": 12,
+   "activity": "bigQuestion",
+   "text": "Determine a theme of a story, drama, or poem from details in the text; summarize the text.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  },
+  {
+   "code": "RL.6.3",
+   "framework": "CCSS-ELA",
+   "grade": "6",
+   "ages": "11 to 13",
+   "printed_page": 47,
+   "activity": "whoAndWhy",
+   "text": "Describe how a particular story’s or drama’s plot unfolds in a series of episodes as well as how the characters respond or change as the plot moves toward a resolution.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  },
+  {
+   "code": "RL.6.2",
+   "framework": "CCSS-ELA",
+   "grade": "6",
+   "ages": "11 to 13",
+   "printed_page": 47,
+   "activity": "bigQuestion",
+   "text": "Determine a theme or central idea of a text and how it is conveyed through particular details; provide a summary of the text distinct from personal opinions or judgments.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  }
+ ]
+}
